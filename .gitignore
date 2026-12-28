@@ -1,0 +1,29 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / Docs site build (VitePress / Docusaurus)
+node_modules/
+dist/
+.vitepress/cache/
+.vitepress/dist/
+.docusaurus/
+build/
+
+# Logs & Temp
+*.log
+*.tmp
+.env
+.env.*
+
+# Large media (audio/video stay outside this repo)
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
+SKILL.md
